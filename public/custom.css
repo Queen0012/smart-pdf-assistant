@@ -1,0 +1,5 @@
+/* Smart PDF Assistant — touches visuelles légères (orange de la marque) */
+:root { --spa-orange: #EA5B1A; }
+#starters button:hover { border-color: var(--spa-orange) !important; }
+#chat-submit:not(:disabled) { background-color: var(--spa-orange) !important; }
+a[href^="#"], .element-link { color: var(--spa-orange) !important; }
